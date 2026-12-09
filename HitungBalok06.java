@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class HitungBalok01 {
+public class HitungBalok06 {
 
     static int hitungLuas(int pjg, int lb) {
         int Luas = pjg * lb;
